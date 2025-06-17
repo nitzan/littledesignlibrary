@@ -1,0 +1,181 @@
+/* Base styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: #fff;
+    color: #222;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Responsive typography */
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+@media (max-width: 900px) {
+    .container {
+        width: 95%;
+    }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+    .container {
+        width: 100%;
+        padding: 0 10px;
+    }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    h3 { font-size: 1rem; }
+}
+
+/* Responsive navigation (example) */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+
+#wrapper {margin: 2em;font-size: 24px;}
+footer {margin: 2em 0;font-size: .9em}
+
+/* Reset and style forms */
+form, fieldset, legend, label, input, select, textarea, button {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    color: inherit;
+    box-sizing: border-box;
+}
+
+input, select, textarea, button {
+    font-size: 1em;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #222;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 0.5em 0.75em;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus, button:focus {
+    outline: none;
+    border-color: #888;
+    background: #fff;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.3em;
+    font-weight: 500;
+}
+
+fieldset {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+legend {
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+button, input[type="submit"], input[type="button"] {
+    cursor: pointer;
+    background: #222;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5em 1.2em;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+button:hover, input[type="submit"]:hover, input[type="button"]:hover {
+    background: #444;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    width: auto;
+    margin-right: 0.5em;
+    accent-color: #222;
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    input, select, textarea, button {
+        font-size: 1em;
+        padding: 0.75em 1em;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    label {
+        margin-bottom: 0.5em;
+        font-size: 1em;
+    }
+    fieldset {
+        padding: 0.75em;
+    }
+    button, input[type="submit"], input[type="button"] {
+        width: 100%;
+        margin-top: 1em;
+    }
+}
+
+
+#slideshow {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin:2em 0;
+}
+
+a {
+    color: rgba(101, 101, 134, 0.7);
+    text-decoration: none;
+    transition: color 0.2s, opacity 0.2s;
+    opacity: 0.7;
+}
+
+a:hover, a:focus {
+    color: #000;
+    opacity: 1;
+}
